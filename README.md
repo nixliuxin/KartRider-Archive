@@ -40,6 +40,7 @@ Kart Archive is an unofficial fan archive of the 2010 KartRider China client: 4,
 ## Features
 
 - **The original garage** — the 2010 garage's own frames, icons, cards and buttons around a 3D stage, with a rider on a kart waiting when you arrive
+- **Sorted into sub-categories** — each category opens on its sub-categories as cards: karts by series (Cotton, Saber, Burst and more), maps by theme in the game's track order, pets by animal, race items by kind; open a card to see what is in it, and the path above the cards steps back
 - **Mix and match** — characters, costumes, karts, goggles, headbands, hand items, balloons, pets, auras and boosters, each in the spot the game puts it; a costume that hides goggles in the game hides them here too
 - **Moments** — garage showcase, start, drift, boost, win and lose, played on whatever you have put together
 - **Keyboard and chat** — steer, drive in place and fire a boost with the game's own keys, and make the rider react by typing in chat

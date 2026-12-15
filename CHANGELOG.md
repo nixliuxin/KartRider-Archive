@@ -7,6 +7,11 @@
 
 What each release of [kartarchive.com](https://kartarchive.com/?lang=en) brought, newest first. The site shows the same notes under About.
 
+## 1.6.3 — 2026-12-15
+
+- Each category on the left now opens on its sub-categories, shown as cards like the items: karts by series (Cotton, Saber, Burst and more), maps by theme in the game's track order, pets by animal, race items by kind (Missiles, Traps and more). A card opens its sub-category, and the path above the cards goes back one step at a time. The Category menu lists the same with counts; a search still lists the items themselves.
+- Smaller changes: in real time and path tracing, Material sits right under the modes and shows while the stage loads; menus show ten rows before they scroll; on a touch screen only the slot in use shows its remove button; the background setting reads Garage; the notes that explained the panels are gone.
+
 ## 1.6.2 — 2026-12-15
 
 - The original look now opens the garage at the same view as Front view in the real-time and path-traced modes: a little above the floor, through a long lens, so all three show the same picture. Swapping a kart or rider keeps the angle you turned to; maps open as before.
