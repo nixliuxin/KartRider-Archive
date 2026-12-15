@@ -17,6 +17,7 @@
   <a href="https://kartarchive.com/"><strong>打开车库</strong></a> ·
   <a href="#功能"><strong>功能</strong></a> ·
   <a href="#按键与聊天"><strong>按键与聊天</strong></a> ·
+  <a href="CHANGELOG.zh-CN.md"><strong>更新记录</strong></a> ·
   <a href="#免责声明"><strong>免责声明</strong></a>
 </p>
 
@@ -24,6 +25,7 @@
   <a href="https://kartarchive.com/"><img src="https://img.shields.io/badge/kartarchive.com-1f6feb?style=flat-square" alt="kartarchive.com"></a>
   <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL">
   <img src="https://img.shields.io/badge/PlayCanvas-e05f2c?style=flat-square&logo=playcanvas&logoColor=white" alt="PlayCanvas">
+  <img src="https://img.shields.io/badge/WebGPU-005a9c?style=flat-square" alt="WebGPU">
   <img src="https://img.shields.io/badge/Cloudflare%20Workers-f38020?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
 </p>
 
@@ -40,8 +42,12 @@
 - **原版车库** —— 2010 年车库自己的边框、图标、卡片和按钮，围着一个三维舞台；一进来就有一个坐在车上的骑手
 - **自由搭配** —— 角色、服装、车、护目镜、头饰、手持、气球、宠物、光环和喷火，都挂在游戏里的位置；游戏里会挡住护目镜的服装，这里同样挡住
 - **动作** —— 车库展示、起跑、漂移、加速、胜利、失败，在你搭好的组合上播放
-- **键盘和聊天** —— 用游戏原来的按键转向、开车灯、触发加速；在聊天框里打字，骑手会做出反应
-- **地图** —— 每张赛道和小屋都能单件打开，带着自己的动态；其中 219 张配的是游戏自己显示的那张赛道卡图
+- **键盘和聊天** —— 用游戏原来的按键转向、原地开动、触发加速；在聊天框里打字，骑手会做出反应
+- **光追和实时** —— 除了原版画面，还能实时绘制，或在浏览器里用光追算出真实的光线、阴影和反射；两种画法都把档案馆做成微缩模型（卡丁车是掉漆的喷漆金属，角色是磨旧的卡纸，地图是皱纹纸），有 48 套影棚灯光可选，拍照能把定格的画面存成最大 4K 的图片。光追需要支持 WebGPU 的电脑浏览器
+- **声音和音乐** —— 车库里有引擎、加速、漂移、语音、宠物和地图环境声；音乐跟着页面换，和游戏里一样；「音乐」页能试听游戏全部 1,186 段音乐和音效
+- **回放** —— 观看游戏自带的 81 场录像，包括 2006 年 K1 总决赛，也可以打开自己的 .ksv 文件；车手有加速喷火、拖痕和名次，镜头沿用原版回放的视角
+- **视频** —— 档案馆宣传片和游戏当年的 CG 宣传片
+- **地图** —— 每张赛道和小屋都能单件打开，带着自己的动态，吊桥、门、起重机都会动；其中 219 张配的是游戏自己显示的那张赛道卡图
 - **凑近看** —— 在模型或地图的任意位置双击（触屏上点两下），视角就绕着那一点转；双击空白处回到初始视角
 - **和游戏一个样** —— 卡通描边，薄的部件正反面都看得见，半透明部件按游戏的顺序叠在一起，车灯光晕始终朝向镜头
 - **四种语言** —— 简体中文、繁体中文、英文和韩文；游戏里有名字的卡片，都用游戏自己的名字
@@ -65,17 +71,17 @@
 | 按键 | 作用 |
 | --- | --- |
 | ← → | 骑手、前轮和方向盘一起转向 |
-| ↑ ↓ | 点亮前灯或尾灯光晕 |
+| 按住 ↑ 或 ↓ | 原地开动：车轮转动，前灯或尾灯亮起 |
 | 按住 `Shift`、`/` 或 `Z`，再按 ↑ | 加速 1 秒 |
 | 聊天框 | 发一句带表情词的话，骑手和宠物各播一次对应的表情 |
 
-小键盘、`IJKL` 和 `WASD` 也能当方向键用，和游戏里一样。其余动作在舞台下方的「动作」栏里。
+小键盘和 `IJKL` 也能当方向键用，和游戏里一样。`W` `A` `S` `D` 在所有三维画面里移动镜头，`Q`、`E` 上下移动。其余动作在舞台下方的「动作」栏里。第一次打开网站时会显示操作指南，之后可以从菜单或 [kartarchive.com/?guide](https://kartarchive.com/?guide) 再打开。
 
 ---
 
 ## 背后的技术
 
-- **浏览器里直接跑** —— WebGL 加 PlayCanvas，以桌面浏览器为主；不用下载，不用插件
+- **浏览器里直接跑** —— WebGL 加 PlayCanvas，以桌面浏览器为主；不用下载，不用插件。光追用 WebGPU，在你自己电脑的显卡上算，不在服务器上渲染
 - **打开什么才加载什么** —— 约 5 GB 的模型和贴图放在 Cloudflare R2，前面只有一个 Cloudflare Workers；打开一张卡片时才取它的文件
 - **不跑脚本也能读** —— 一个简单的目录页，加上按语言生成的页头，搜索引擎和大模型问答工具都能读到每张卡片
 
