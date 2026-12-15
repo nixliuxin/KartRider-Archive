@@ -7,6 +7,11 @@
 
 What each release of [kartarchive.com](https://kartarchive.com/?lang=en) brought, newest first. The site shows the same notes under About.
 
+## 1.6.2 — 2026-12-15
+
+- The original look now opens the garage at the same view as Front view in the real-time and path-traced modes: a little above the floor, through a long lens, so all three show the same picture. Swapping a kart or rider keeps the angle you turned to; maps open as before.
+- Photo, Lighting and Adjust each open with a close button, and the button that opened one looks pressed while it is open.
+
 ## 1.6.1 — 2026-12-15
 
 - Path tracing now works on a Mac. Until now it stopped as soon as it started, saying the graphics device reported an error.
