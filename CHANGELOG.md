@@ -7,6 +7,10 @@
 
 What each release of [kartarchive.com](https://kartarchive.com/?lang=en) brought, newest first. The site shows the same notes under About.
 
+## 1.6.4 — 2026-12-15
+
+- Path tracing is no longer switched off on phones: a phone whose browser has WebGPU, such as Safari on iOS 26 and later, can now use it. On a phone a still picture refines to fewer samples, so the finished image comes sooner.
+
 ## 1.6.3 — 2026-12-15
 
 - Each category on the left now opens on its sub-categories, shown as cards like the items: karts by series (Cotton, Saber, Burst and more), maps by theme in the game's track order, pets by animal, race items by kind (Missiles, Traps and more). A card opens its sub-category, and the path above the cards goes back one step at a time. The Category menu lists the same with counts; a search still lists the items themselves.

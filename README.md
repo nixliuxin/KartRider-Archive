@@ -44,7 +44,7 @@ Kart Archive is an unofficial fan archive of the 2010 KartRider China client: 4,
 - **Mix and match** — characters, costumes, karts, goggles, headbands, hand items, balloons, pets, auras and boosters, each in the spot the game puts it; a costume that hides goggles in the game hides them here too
 - **Moments** — garage showcase, start, drift, boost, win and lose, played on whatever you have put together
 - **Keyboard and chat** — steer, drive in place and fire a boost with the game's own keys, and make the rider react by typing in chat
-- **Path tracing and real time** — besides the original look, draw the stage in real time or path traced in your browser, with real light, shadows and reflections; both turn the archive into a miniature model (karts of chipped painted metal, riders of worn card, maps of crepe paper) under 48 studio lighting setups, and a photo saves the frozen moment up to 4K. Path tracing needs a computer browser with WebGPU
+- **Path tracing and real time** — besides the original look, draw the stage in real time or path traced in your browser, with real light, shadows and reflections; both turn the archive into a miniature model (karts of chipped painted metal, riders of worn card, maps of crepe paper) under 48 studio lighting setups, and a photo saves the frozen moment up to 4K. Path tracing needs a browser with WebGPU, on a computer or a phone
 - **Sound and music** — the engine, boosts, drifts, voices, pets and a map's ambience in the garage, music that changes with the page as in the game, and a Music page with all 1,186 pieces of the game's music and sounds
 - **Replays** — watch the 81 races the game came with, the 2006 K1 final among them, or open your own .ksv file, with the racers' flames, skid marks and places and the original replay cameras
 - **Videos** — the archive's trailer and the game's old CG trailers
@@ -82,7 +82,7 @@ The numpad and IJKL work as arrows too, as they do in the game. W A S D move the
 
 ## Under the Hood
 
-- **Runs in the browser** — WebGL with PlayCanvas, made for desktop browsers first; no download, no plugin. The path tracer runs on WebGPU, on your own computer's graphics card; nothing is rendered on a server
+- **Runs in the browser** — WebGL with PlayCanvas, made for desktop browsers first; no download, no plugin. The path tracer runs on WebGPU, on your own device's graphics chip; nothing is rendered on a server
 - **Loads what you open** — about 5 GB of models and textures sit in Cloudflare R2 behind one Cloudflare Worker, and each card's files arrive only when you open that card
 - **Readable without JavaScript** — a plain catalog page and per-language page heads let search engines and AI answer engines read every card
 
