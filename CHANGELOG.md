@@ -7,6 +7,10 @@
 
 What each release of [kartarchive.com](https://kartarchive.com/?lang=en) brought, newest first. The site shows the same notes under About.
 
+## 1.6.5 — 2026-12-15
+
+- Path tracing is switched off on phones again: in 1.6.4 it could freeze the page on an iPhone. On a computer nothing changes.
+
 ## 1.6.4 — 2026-12-15
 
 - Path tracing is no longer switched off on phones: a phone whose browser has WebGPU, such as Safari on iOS 26 and later, can now use it. On a phone a still picture refines to fewer samples, so the finished image comes sooner.
