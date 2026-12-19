@@ -7,6 +7,11 @@
 
 What each release of [kartarchive.com](https://kartarchive.com/?lang=en) brought, newest first. The site shows the same notes under About.
 
+## 1.7.0 — 2026-12-18
+
+- Paint: the rider and the kart can each wear one of the game's 13 paint colors, or any color you choose. In the garage, the small swatch on the rider's and the kart's slot opens its palette; the same choice is under Properties when the item is selected. Unlike the game, where both share one color, the rider and the kart are painted separately, and each color stays when you swap in another rider or kart.
+- A decal takes its kart's color and the balloon its rider's. 752 of the 804 characters and 413 of the 418 karts can be painted; the outfits and karts the game never paints keep their own colors.
+
 ## 1.6.5 — 2026-12-15
 
 - Path tracing is switched off on phones again: in 1.6.4 it could freeze the page on an iPhone. On a computer nothing changes.
