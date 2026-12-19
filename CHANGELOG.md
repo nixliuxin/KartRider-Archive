@@ -7,6 +7,10 @@
 
 What each release of [kartarchive.com](https://kartarchive.com/?lang=en) brought, newest first. The site shows the same notes under About.
 
+## 1.7.1 — 2026-12-18
+
+- The loading screen shows the whole picture of what is loading, without black bars at its sides: a square card for a rider, kart or other item, a wide card for a map. Its bar moves on as the files come in instead of staying empty until the end, and the count shows only when several things load at once. The recording rider's picture on a replay's details screen fills its frame the same way.
+
 ## 1.7.0 — 2026-12-18
 
 - Paint: the rider and the kart can each wear one of the game's 13 paint colors, or any color you choose. In the garage, the small swatch on the rider's and the kart's slot opens its palette; the same choice is under Properties when the item is selected. Unlike the game, where both share one color, the rider and the kart are painted separately, and each color stays when you swap in another rider or kart.
