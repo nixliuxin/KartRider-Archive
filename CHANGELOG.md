@@ -7,6 +7,10 @@
 
 What each release of [kartarchive.com](https://kartarchive.com/?lang=en) brought, newest first. The site shows the same notes under About.
 
+## 1.8.0 — 2026-12-18
+
+- The stage can go full screen. The button at the right end of the timeline under the stage spreads the stage over the whole screen, with only play and the timeline left along its bottom edge; they fade when you leave them alone and come back when you move the mouse or tap the screen. The same button, or Escape, brings back the garage, with the camera, the playback position and pause as they were. Every item and every replay has it; on iPhone, where a page cannot go full screen, the stage fills the browser window instead.
+
 ## 1.7.2 — 2026-12-18
 
 - The archive always opens in the original look. Real time or path traced, once chosen, stays through a reload in the same tab and goes back to the original look on your next visit; a link that names a mode still opens in it.
