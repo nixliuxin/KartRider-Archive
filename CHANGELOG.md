@@ -7,6 +7,11 @@
 
 What each release of [kartarchive.com](https://kartarchive.com/?lang=en) brought, newest first. The site shows the same notes under About.
 
+## 1.7.2 — 2026-12-18
+
+- The archive always opens in the original look. Real time or path traced, once chosen, stays through a reload in the same tab and goes back to the original look on your next visit; a link that names a mode still opens in it.
+- The original look now has the same menus as the other two modes: under the modes, its Look (Game preview or Lit) sits where they have Material, and the next row has Photo, Front view and Adjust in all three. The original look's Adjust holds the background, the toon scene lookup and the grid, which used to sit in the view settings strip over the stage; the taskbar's settings button now opens it. Path tracing's photo panel can also save the picture as it is. Escape closes an open panel.
+
 ## 1.7.1 — 2026-12-18
 
 - The loading screen shows the whole picture of what is loading, without black bars at its sides: a square card for a rider, kart or other item, a wide card for a map. Its bar moves on as the files come in instead of staying empty until the end, and the count shows only when several things load at once. The recording rider's picture on a replay's details screen fills its frame the same way.
